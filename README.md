@@ -1,3 +1,7 @@
+# OUTDATED!
+
+Please use a rewritten c# version (also packaged directly as an exe + other utils) at [winsentials](https://github.com/fs-dbg/winsentials)
+
 # love4wallpaper
 
 **FULLY open sourced, local and pretty much ZERO idle cpu**
